@@ -1,1 +1,1 @@
-Build settings and compilers used for simple two way branch (Zhi): Add here
+Build settings and compilers used for simple two way branch (Zhi): [Here](https://github.com/stephanmg/wave3d/wiki/Zhi's-build-settings)
